@@ -1,0 +1,10 @@
+vocab_min_freq: 0
+padding_str: '<pad>'
+start_str: '<sos>'
+end_str: '<eos>'
+unknown_str: '<unk>'
+max_en_length: 150
+max_cn_length: 150
+train_dataset_file: 'Dataset_Small/cmn_train.txt'
+valid_dataset_file: 'Dataset_Small/cmn_valid.txt'
+tmp_file: 'Dataset_Small/dataset.plk'
